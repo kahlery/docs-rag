@@ -1,0 +1,227 @@
+{
+  "embedder": "fastembed:BAAI/bge-small-en-v1.5",
+  "documents": 19,
+  "questions": {
+    "direct": 16,
+    "paraphrase": 22,
+    "multi": 6,
+    "unanswerable": 12
+  },
+  "machine": "Darwin arm64, Python 3.14.7",
+  "runs": [
+    {
+      "chunker": "fixed:800:150",
+      "chunks": 50,
+      "mode": "vector",
+      "recall@1": 0.557,
+      "recall@3": 0.727,
+      "recall@5": 0.807,
+      "recall@10": 0.909,
+      "mrr@10": 0.689,
+      "ndcg@10": 0.737,
+      "recall@5_by_kind": {
+        "direct": 1.0,
+        "multi": 0.917,
+        "paraphrase": 0.636
+      },
+      "recall@2000chars": 0.727,
+      "context_chars@5": 3171,
+      "latency_ms_p50": 7.47,
+      "latency_ms_p95": 11.62,
+      "incomplete@5": [
+        "q22",
+        "q24",
+        "q26",
+        "q29",
+        "q30",
+        "q32",
+        "q37",
+        "q38",
+        "q43"
+      ]
+    },
+    {
+      "chunker": "fixed:800:150",
+      "chunks": 50,
+      "mode": "bm25",
+      "recall@1": 0.523,
+      "recall@3": 0.591,
+      "recall@5": 0.625,
+      "recall@10": 0.727,
+      "mrr@10": 0.591,
+      "ndcg@10": 0.617,
+      "recall@5_by_kind": {
+        "direct": 1.0,
+        "multi": 0.917,
+        "paraphrase": 0.273
+      },
+      "recall@2000chars": 0.591,
+      "context_chars@5": 3593,
+      "latency_ms_p50": 0.25,
+      "latency_ms_p95": 0.61,
+      "incomplete@5": [
+        "q18",
+        "q19",
+        "q20",
+        "q21",
+        "q22",
+        "q25",
+        "q26",
+        "q27",
+        "q29",
+        "q30",
+        "q31",
+        "q32",
+        "q33",
+        "q35",
+        "q36",
+        "q38",
+        "q43"
+      ]
+    },
+    {
+      "chunker": "fixed:800:150",
+      "chunks": 50,
+      "mode": "hybrid",
+      "recall@1": 0.489,
+      "recall@3": 0.648,
+      "recall@5": 0.705,
+      "recall@10": 0.864,
+      "mrr@10": 0.616,
+      "ndcg@10": 0.67,
+      "recall@5_by_kind": {
+        "direct": 1.0,
+        "multi": 1.0,
+        "paraphrase": 0.409
+      },
+      "recall@2000chars": 0.614,
+      "context_chars@5": 3491,
+      "latency_ms_p50": 7.76,
+      "latency_ms_p95": 10.31,
+      "incomplete@5": [
+        "q18",
+        "q20",
+        "q22",
+        "q24",
+        "q26",
+        "q27",
+        "q29",
+        "q30",
+        "q31",
+        "q32",
+        "q33",
+        "q35",
+        "q38"
+      ]
+    },
+    {
+      "chunker": "structure:800",
+      "chunks": 93,
+      "mode": "vector",
+      "recall@1": 0.648,
+      "recall@3": 0.841,
+      "recall@5": 0.898,
+      "recall@10": 0.932,
+      "mrr@10": 0.792,
+      "ndcg@10": 0.813,
+      "recall@5_by_kind": {
+        "direct": 1.0,
+        "multi": 0.917,
+        "paraphrase": 0.818
+      },
+      "recall@2000chars": 0.875,
+      "context_chars@5": 1874,
+      "latency_ms_p50": 10.26,
+      "latency_ms_p95": 14.25,
+      "incomplete@5": [
+        "q22",
+        "q29",
+        "q30",
+        "q37",
+        "q44"
+      ]
+    },
+    {
+      "chunker": "structure:800",
+      "chunks": 93,
+      "mode": "bm25",
+      "recall@1": 0.466,
+      "recall@3": 0.591,
+      "recall@5": 0.614,
+      "recall@10": 0.705,
+      "mrr@10": 0.57,
+      "ndcg@10": 0.59,
+      "recall@5_by_kind": {
+        "direct": 1.0,
+        "multi": 0.833,
+        "paraphrase": 0.273
+      },
+      "recall@2000chars": 0.625,
+      "context_chars@5": 1908,
+      "latency_ms_p50": 0.25,
+      "latency_ms_p95": 0.87,
+      "incomplete@5": [
+        "q18",
+        "q20",
+        "q21",
+        "q22",
+        "q25",
+        "q26",
+        "q27",
+        "q29",
+        "q30",
+        "q31",
+        "q32",
+        "q33",
+        "q35",
+        "q36",
+        "q37",
+        "q38",
+        "q43",
+        "q44"
+      ]
+    },
+    {
+      "chunker": "structure:800",
+      "chunks": 93,
+      "mode": "hybrid",
+      "recall@1": 0.557,
+      "recall@3": 0.716,
+      "recall@5": 0.75,
+      "recall@10": 0.818,
+      "mrr@10": 0.676,
+      "ndcg@10": 0.706,
+      "recall@5_by_kind": {
+        "direct": 1.0,
+        "multi": 1.0,
+        "paraphrase": 0.5
+      },
+      "recall@2000chars": 0.716,
+      "context_chars@5": 1956,
+      "latency_ms_p50": 10.04,
+      "latency_ms_p95": 17.4,
+      "incomplete@5": [
+        "q20",
+        "q22",
+        "q25",
+        "q27",
+        "q29",
+        "q31",
+        "q32",
+        "q33",
+        "q35",
+        "q37",
+        "q38"
+      ]
+    }
+  ],
+  "labelled_passages_inside_one_chunk": {
+    "fixed:800:150": "51/51",
+    "structure:800": "51/51"
+  },
+  "top_score_auc_answerable_vs_unanswerable": {
+    "fixed:800:150": 0.598,
+    "structure:800": 0.61
+  },
+  "answers": null
+}

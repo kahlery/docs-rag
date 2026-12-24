@@ -1,0 +1,26 @@
+HARBOR AND TERN RELEASE NOTES
+Fictional sample document. Quillhaven Instruments and its products do not exist.
+
+Harbor 7.4, 11 May 2026
+
+Weekly exports can be written in Parquet format. The dashboard loads readings about three times faster for workspaces with more than 500 sensors. Fixed: alerts for groups ignored quiet hours when a member had been renamed.
+
+Harbor 7.3, 2 March 2026
+
+Fresh air calibration can be started for several sensors at once. The old Flash-based floor plan editor has been removed; existing plans were converted.
+
+Tern 3 firmware 2.8, 19 February 2026
+
+Fixes a fault that drained the battery within weeks when the gateway was switched off for a long time. All customers should update. The update needs a battery level of at least 20 percent.
+
+Harbor 7.2, 14 January 2026
+
+Dark mode. Administrators can require a security key for all members of a workspace. Support for Internet Explorer has ended.
+
+Tern 3 firmware 2.7, 3 December 2025
+
+The radio changes channels automatically when it detects interference. Known problem: sensors can report a temperature that is 0.3 degrees too high in the first ten minutes after a restart.
+
+Perch firmware 5.1, 20 November 2025
+
+Adds WPA3 for Wi-Fi. Gateways made before 2021 cannot be updated to this version and keep receiving security fixes for version 4 until the end of 2027.

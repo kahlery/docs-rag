@@ -1,0 +1,68 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 599 >>
+stream
+BT /F1 11 Tf 15 TL 60 780 Td
+(Safety information for Tern 3) Tj T*
+() Tj T*
+(Fictional sample document. Quillhaven Instruments and its products do not exist.) Tj T*
+() Tj T*
+(Tern 3 contains a lithium thionyl chloride cell of size C. Do not open, crush or) Tj T*
+(recharge the device, and do not heat it above 85 degrees Celsius. A damaged cell can) Tj T*
+(release irritating gas. Leave the room, air it for at least 30 minutes and do not) Tj T*
+(touch leaked liquid without nitrile gloves.) Tj T*
+() Tj T*
+(In case of fire use a class D extinguisher or dry sand. Never use water.) Tj T*
+() Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 592 >>
+stream
+BT /F1 11 Tf 15 TL 60 780 Td
+(Transport and storage) Tj T*
+() Tj T*
+(Sensors are shipped as dangerous goods of class 9 under UN 3091. A parcel may contain) Tj T*
+(at most twelve sensors when it travels by air. Store unused sensors between 5 and 30) Tj T*
+(degrees Celsius. A sensor loses about one percent of its charge per year in storage.) Tj T*
+() Tj T*
+(Disposal) Tj T*
+() Tj T*
+(Do not put the sensor in household waste. Return it to Quillhaven free of charge or) Tj T*
+(take it to a collection point for batteries. We recover about 70 percent of the) Tj T*
+(material.) Tj T*
+() Tj T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 6 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000841 00000 n 
+0000000967 00000 n 
+0000001610 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1736
+%%EOF
